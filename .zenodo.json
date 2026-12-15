@@ -1,0 +1,24 @@
+{
+  "title": "Evaluating and generating hard instances for the CDT problem: replication code",
+  "description": "MATLAB code reproducing the experiments of the paper: generators of hard CDT instances, the bounds compared in the paper, the tests for the finiteness of k*, and the published instances with n = 2 and n = 5.",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Consolini, Luca",
+      "affiliation": "Universita di Parma"
+    },
+    {
+      "name": "Locatelli, Marco",
+      "affiliation": "Universita di Parma"
+    }
+  ],
+  "keywords": [
+    "CDT problem",
+    "trust region",
+    "quadratic programming",
+    "Lagrangian bounds",
+    "hard instances"
+  ]
+}
