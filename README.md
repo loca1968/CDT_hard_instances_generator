@@ -1,5 +1,5 @@
 # Evaluating and generating hard instances for the CDT problem
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25243101.svg)](https://doi.org/10.5281/zenodo.25243101)
 Replication code for
 
 > L. Consolini and M. Locatelli,
