@@ -20,3 +20,7 @@ preferred-citation:
   year: 2026
   journal: "TODO"
   doi: "TODO"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25243101
+    description: "Concept DOI, all versions of the code"
