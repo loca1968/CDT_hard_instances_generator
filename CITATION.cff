@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+license: MIT
+repository-code: "https://github.com/loca1968/CDT_hard_instances_generator"
+title: "Evaluating and generating hard instances for the CDT problem - replication code"
+authors:
+  - family-names: Consolini
+    given-names: Luca
+  - family-names: Locatelli
+    given-names: Marco
+preferred-citation:
+  type: article
+  title: "Evaluating and generating hard instances for the CDT problem"
+  authors:
+    - family-names: Consolini
+      given-names: Luca
+    - family-names: Locatelli
+      given-names: Marco
+  # TODO fill in once the paper is accepted
+  year: 2026
+  journal: "TODO"
+  doi: "TODO"
